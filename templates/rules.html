@@ -1,0 +1,61 @@
+{% extends "base.html" %}
+{% block title %}Rules{% endblock %}
+
+{% block content %}
+
+<div class="rules-header">
+    <h2>Rules</h2>
+</div>
+
+<div class="card rules-wrapper">
+
+    <!-- TOP BAR INSIDE CARD -->
+    <div class="rules-top">
+        <input type="text" placeholder="Search">
+    </div>
+
+    <table class="rules-table">
+        <thead>
+            <tr>
+                <th>
+                    <input type="checkbox" id="selectAll">
+                </th>
+                <th>Action</th>
+                <th class="sortable">Matching</th>
+                <th>On</th>
+                <th>Schedule</th>
+                <th>Create Time</th>
+                <th></th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td><input type="checkbox" class="row-check"></td>
+                <td class="action block"><i data-lucide="ban"></i> Block</td>
+                <td><span class="tag">IP</span> 89.144.12.17</td>
+                <td><i data-lucide="monitor"></i> All Devices</td>
+                <td>Always</td>
+                <td>10/3/2020 4:39 PM</td>
+                <td class="menu"><i data-lucide="more-vertical"></i></td>
+            </tr>
+
+            <tr>
+                <td><input type="checkbox" class="row-check"></td>
+                <td class="action allow"><i data-lucide="check"></i> Allow</td>
+                <td><i data-lucide="globe"></i> Albania</td>
+                <td>Vlan 222</td>
+                <td>Always</td>
+                <td>7/28/2020 11:53 AM</td>
+                <td class="menu"><i data-lucide="more-vertical"></i></td>
+            </tr>
+        </tbody>
+    </table>
+
+</div>
+
+<script>
+    lucide.createIcons();
+</script>
+
+{% endblock %}

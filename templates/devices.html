@@ -1,0 +1,106 @@
+{% extends "base.html" %}
+{% block title %}Devices{% endblock %}
+
+{% block content %}
+
+<h2 class="page-title">Devices</h2>
+
+<!-- STATS -->
+<div class="device-stats">
+    <div class="stat-card">
+        <span>Online Devices</span>
+        <h2>5</h2>
+    </div>
+
+    <div class="stat-card">
+        <span>Offline Devices</span>
+        <h2>5</h2>
+    </div>
+
+    <div class="stat-card">
+        <span>Total Devices</span>
+        <h2>10</h2>
+    </div>
+</div>
+
+<!-- TABLE CARD -->
+<div class="card table-card">
+
+    <!-- SEARCH INSIDE -->
+    <div class="table-search">
+        <input type="text" id="searchInput" placeholder="Search devices...">
+    </div>
+
+    <!-- TABLE -->
+    <table id="deviceTable">
+        <thead>
+            <tr>
+                <th>DEVICE</th>
+                <th>STATUS</th>
+                <th>IP ADDRESS</th>
+                <th>MAC ADDRESS</th>
+                <th>BANDWIDTH</th>
+                <th>ACTIONS</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>MacBook Pro</td>
+                <td><span class="badge green">online</span></td>
+                <td>192.168.1.10</td>
+                <td>AA:BB:CC:DD:EE:01</td>
+                <td>45 MB/s</td>
+                <td class="action-btn">✏️</td>
+            </tr>
+
+            <tr>
+                <td>iPhone 14 Pro</td>
+                <td><span class="badge green">online</span></td>
+                <td>192.168.1.11</td>
+                <td>AA:BB:CC:DD:EE:02</td>
+                <td>12 MB/s</td>
+                <td class="action-btn">✏️</td>
+            </tr>
+
+            <tr>
+                <td>Samsung Galaxy</td>
+                <td><span class="badge gray">offline</span></td>
+                <td>192.168.1.12</td>
+                <td>AA:BB:CC:DD:EE:03</td>
+                <td>0 MB/s</td>
+                <td class="action-btn">✏️</td>
+            </tr>
+
+            <tr>
+                <td>iPad Air</td>
+                <td><span class="badge green">online</span></td>
+                <td>192.168.1.13</td>
+                <td>AA:BB:CC:DD:EE:04</td>
+                <td>8 MB/s</td>
+                <td class="action-btn">✏️</td>
+            </tr>
+
+            <tr>
+                <td>Dell Laptop</td>
+                <td><span class="badge green">online</span></td>
+                <td>192.168.1.14</td>
+                <td>AA:BB:CC:DD:EE:05</td>
+                <td>32 MB/s</td>
+                <td class="action-btn">✏️</td>
+            </tr>
+
+            <tr>
+                <td>Smart Thermostat</td>
+                <td><span class="badge green">online</span></td>
+                <td>192.168.1.20</td>
+                <td>AA:BB:CC:DD:EE:06</td>
+                <td>0.5 MB/s</td>
+                <td class="action-btn">✏️</td>
+            </tr>
+        </tbody>
+    </table>
+
+</div>
+
+{% endblock %}

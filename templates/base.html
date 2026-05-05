@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{% block title %}FortiPi{% endblock %}</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+<div class="sidebar" id="sidebar">
+    <div class="logo">
+        <i data-lucide="wifi"></i>
+        <span class="logo-text">FortiPi</span>
+    </div>
+
+    <ul>
+        <li class="{% if request.path == '/' %}active{% endif %}">
+            <a href="/"><i data-lucide="layout-dashboard"></i><span>Dashboard</span></a>
+        </li>
+
+        <li class="{% if request.path == '/devices' %}active{% endif %}">
+            <a href="/devices"><i data-lucide="monitor"></i><span>Devices</span></a>
+        </li>
+
+        <li class="{% if request.path == '/rules' %}active{% endif %}">
+            <a href="/rules"><i data-lucide="settings"></i><span>Rules</span></a>
+        </li>
+
+        <li class="{% if request.path == '/insights' %}active{% endif %}">
+            <a href="/insights"><i data-lucide="bar-chart-3"></i><span>Insights</span></a>
+        </li>
+
+        <li class="{% if request.path == '/reports' %}active{% endif %}">
+            <a href="/reports"><i data-lucide="file-text"></i><span>Reports</span></a>
+        </li>
+    </ul>
+</div>
+
+<!-- MAIN -->
+<div class="main">
+
+    <!-- TOP BAR -->
+    <div class="top-bar">
+        <div class="menu-icon" onclick="toggleSidebar()">☰</div>
+        <div class="signout">
+            <i data-lucide="log-out"></i> Sign Out
+        </div>
+    </div>
+
+    {% block content %}{% endblock %}
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

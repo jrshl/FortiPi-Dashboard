@@ -1,0 +1,93 @@
+{% extends "base.html" %}
+{% block title %}Reports{% endblock %}
+
+{% block content %}
+
+<h2 class="page-title">Network Reports</h2>
+
+<!-- FILTER BAR -->
+<div class="card report-filters">
+    <div class="filters-left">
+        <span class="filter-label">Filters:</span>
+
+        <select>
+            <option>This Week</option>
+            <option>Last Week</option>
+        </select>
+
+        <select>
+            <option>All Types</option>
+            <option>Performance</option>
+            <option>Security</option>
+            <option>Usage</option>
+        </select>
+    </div>
+</div>
+
+<!-- REPORT LIST -->
+<div class="report-card">
+    <h4>Available Reports</h4>
+
+    <!-- REPORT 1 -->
+    <div class="report-item">
+        <div>
+            <b>Weekly Network Performance Report</b>
+            <div class="sub">
+                2026-03-17 to 2026-03-24 • Size: 2.4 MB <br>
+                Average uptime: 99.8% • Peak traffic: 170 MB/s • Total devices: 124
+            </div>
+
+            <div class="tags">
+                <span class="tag blue">performance</span>
+                <span class="tag green">completed</span>
+            </div>
+        </div>
+
+        <button class="download-btn">
+            ⬇ Download
+        </button>
+    </div>
+
+    <!-- REPORT 2 -->
+    <div class="report-item">
+        <div>
+            <b>Security Audit Report</b>
+            <div class="sub">
+                2026-03-20 • Size: 1.8 MB <br>
+                3 alerts detected • 2 resolved • 1 pending
+            </div>
+
+            <div class="tags">
+                <span class="tag red">security</span>
+                <span class="tag green">completed</span>
+            </div>
+        </div>
+
+        <button class="download-btn">
+            ⬇ Download
+        </button>
+    </div>
+
+    <!-- REPORT 3 -->
+    <div class="report-item">
+        <div>
+            <b>Bandwidth Usage Analysis</b>
+            <div class="sub">
+                2026-03-01 to 2026-03-24 • Size: 3.1 MB <br>
+                Total bandwidth: 268 GB • Top consumer: Office group (120 GB)
+            </div>
+
+            <div class="tags">
+                <span class="tag purple">usage</span>
+                <span class="tag green">completed</span>
+            </div>
+        </div>
+
+        <button class="download-btn">
+            ⬇ Download
+        </button>
+    </div>
+
+</div>
+
+{% endblock %}

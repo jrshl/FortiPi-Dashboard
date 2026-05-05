@@ -1,0 +1,175 @@
+{% extends "base.html" %}
+{% block title %}Dashboard{% endblock %}
+
+{% block content %}
+
+<div class="top-row">
+
+    <div class="big-chart">
+        <canvas id="lineChart"></canvas>
+
+        <div class="chart-legend">
+            <p><span class="dot blue"></span> website 1 <b>48.52M</b></p>
+            <p><span class="dot orange"></span> website 2 <b>34.23M</b></p>
+            <p><span class="dot green"></span> website 3 <b>26.64M</b></p>
+            <p><span class="dot yellow"></span> website 4 <b>15.56M</b></p>
+            <p><span class="dot cyan"></span> website 5 <b>8.12M</b></p>
+        </div>
+    </div>
+
+    <div class="right-panel">
+
+    <!-- TOP SMALL CARDS -->
+    <div class="mini-cards">
+        <div class="mini-card">
+            <span>Devices</span>
+            <h2>5</h2>
+        </div>
+
+        <div class="mini-card">
+            <span>Active</span>
+            <h2>5</h2>
+        </div>
+
+        <div class="mini-card">
+            <span>Rules</span>
+            <h2>5</h2>
+        </div>
+    </div>
+
+    <!-- DATA USAGE -->
+    <div class="card">
+        <div class="card-header">Data Usage</div>
+
+        <div class="progress-bar">
+            <div class="progress-fill blue" style="width: 65%;"></div>
+        </div>
+
+        <div class="usage-info">
+            <span><b>555 GB</b> <span class="light-text">used</span></span>
+            <span>555 GB remains</span>
+        </div>
+    </div>
+
+    <!-- BLOCKED FLOWS -->
+    <div class="card">
+        <div class="card-header">
+            Blocked Flows
+            <small>Last 24 hours</small>
+        </div>
+
+        <div class="progress-bar">
+            <div class="progress-fill red" style="width: 55%;"></div>
+        </div>
+
+        <div class="blocked-info">
+            <div>
+                <span class="dot red"></span>
+                <b>5,555</b> blocked
+            </div>
+            <div>
+                <span class="dot gray"></span>
+                55,555 flows
+            </div>
+        </div>
+    </div>
+
+    </div>
+</div>
+
+<div class="bottom-row">
+
+    <div class="card activity">
+    <h4>Recent Activity</h4>
+
+    <div class="activity-item">
+        <div>
+            <span class="dot green"></span>
+            <b>iPhone 14 Pro</b>
+            <div class="sub">Connected to WiFi</div>
+        </div>
+        <span class="time">2 min ago</span>
+    </div>
+
+    <div class="activity-item">
+        <div>
+            <span class="dot yellow"></span>
+            <b>MacBook Pro</b>
+            <div class="sub">Disconnected</div>
+        </div>
+        <span class="time">15 min ago</span>
+    </div>
+
+    <div class="activity-item">
+        <div>
+            <span class="dot green"></span>
+            <b>Samsung Galaxy S21</b>
+            <div class="sub">Connected</div>
+        </div>
+        <span class="time">1 hour ago</span>
+    </div>
+
+    <div class="activity-item">
+        <div>
+            <span class="dot red"></span>
+            <b>Unknown Device</b>
+            <div class="sub">Blocked by firewall rule</div>
+        </div>
+        <span class="time">2 hours ago</span>
+    </div>
+
+    <div class="activity-item">
+        <div>
+            <span class="dot green"></span>
+            <b>Office Printer</b>
+            <div class="sub">Reconnected</div>
+        </div>
+        <span class="time">3 hours ago</span>
+    </div>
+
+    </div>
+
+    <div class="card network">
+    <h4>Network Groups</h4>
+
+    <div class="group-item">
+        <span class="badge">Office</span>
+        <div class="group-info">
+            <b>45 devices</b>
+            <small>120 GB used</small>
+        </div>
+    </div>
+
+    <div class="group-item">
+        <span class="badge">Guest</span>
+        <div class="group-info">
+            <b>18 devices</b>
+            <small>45 GB used</small>
+        </div>
+    </div>
+
+    <div class="group-item">
+        <span class="badge">IoT</span>
+        <div class="group-info">
+            <b>12 devices</b>
+            <small>8 GB used</small>
+        </div>
+    </div>
+
+    <div class="group-item">
+        <span class="badge">Management</span>
+        <div class="group-info">
+            <b>5 devices</b>
+            <small>30 GB used</small>
+        </div>
+    </div>
+
+    </div>
+
+    <div class="pie card">
+        <canvas id="pieChart"></canvas>
+    </div>
+
+</div>
+
+{% endblock %}

@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+{% block title %}Insights{% endblock %}
+
+{% block content %}
+
+<h2 class="page-title">Network Insights</h2>
+
+<!-- TOP -->
+<div class="insights-top">
+
+    <!-- LEFT CARDS -->
+    <div class="insight-cards">
+        <div class="stat-card">
+            <div class="icon blue">📈</div>
+            <h3>170 MB/s</h3>
+            <span>Peak Traffic</span>
+        </div>
+
+        <div class="stat-card">
+            <div class="icon green">👥</div>
+            <h3>80</h3>
+            <span>Avg Connections</span>
+        </div>
+
+        <div class="stat-card">
+            <div class="icon purple">⚡</div>
+            <h3>268 GB</h3>
+            <span>Total Bandwidth</span>
+        </div>
+
+        <div class="stat-card">
+            <div class="icon orange">📊</div>
+            <h3>99.8%</h3>
+            <span>Uptime</span>
+        </div>
+    </div>
+
+    <!-- RIGHT BIG CHART -->
+    <div class="card big-chart">
+        <h4>Real-Time Network Activity</h4>
+        <canvas id="insightLineChart"></canvas>
+    </div>
+
+</div>
+
+<!-- BOTTOM -->
+<div class="insights-bottom">
+
+    <!-- RIGHT BAR -->
+    <div class="card">
+        <h4>Top Devices by Data Usage</h4>
+        <canvas id="barChart"></canvas>
+    </div>
+
+</div>
+
+{% endblock %}
